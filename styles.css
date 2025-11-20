@@ -267,6 +267,9 @@ body {
   .left {
     max-width: 350px;
   }
+  .left img {
+    height: 300px;
+}
   .web-3 {
     gap: 20px;
     grid-template-columns: 1fr;
